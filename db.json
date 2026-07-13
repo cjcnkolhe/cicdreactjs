@@ -1,0 +1,25 @@
+{
+  "products": [
+    {
+      "id": "prod01",
+      "productName": "Iphone 17",
+      "category": "electronics",
+      "price": 170000,
+      "isAvailable": true
+    },
+    {
+      "id": "6630",
+      "productName": "Tv",
+      "price": "2500000",
+      "category": "electronics",
+      "isAvailable": true
+    },
+    {
+      "id": "7682",
+      "productName": "okk",
+      "price": "10",
+      "category": "bagl",
+      "isAvailable": false
+    }
+  ]
+}
